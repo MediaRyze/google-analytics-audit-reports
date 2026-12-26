@@ -1,0 +1,27 @@
+{
+  "name": "google-analytics-audit-reports",
+  "displayName": "Google Analytics Audit & Reports - Ryze",
+  "version": "1.0.0",
+  "description": "Google Analytics audit and reports for website owners and marketers. Six skills check if Google Analytics 4 counts correctly, show where visits and results come from, find landing pages that bring few results, count visits from AI assistants, test one key event and write a one-page monthly report. Works with a connected Google Analytics tool, exported files or pasted numbers. The skills only read your property, and nothing is saved or sent without your approval.",
+  "author": {
+    "name": "MediaRyze",
+    "url": "https://github.com/MediaRyze"
+  },
+  "homepage": "https://github.com/MediaRyze/google-analytics-audit-reports",
+  "repository": "https://github.com/MediaRyze/google-analytics-audit-reports",
+  "privacyPolicyUrl": "https://github.com/MediaRyze/google-analytics-audit-reports/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/MediaRyze/google-analytics-audit-reports/issues",
+  "documentationUrl": "https://github.com/MediaRyze/google-analytics-audit-reports#readme",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "google-analytics",
+    "ga4",
+    "analytics-audit",
+    "marketing-reports",
+    "landing-pages",
+    "ai-traffic",
+    "key-events"
+  ],
+  "skills": "./skills"
+}
